@@ -1,0 +1,14 @@
+** Delivery Boy Data
+Delivery Boy Email_ID : rahul@gmail.com
+Delivery Boy Password :rahul123
+
+Delivery Boy Email_ID : amit@gmail.com
+Delivery Boy Password :amit123
+
+** Admin Data
+Admin Email_ID: admin@gmail.com
+Admin Password :admin@123
+
+** user/ Customer
+User Email_ID: priyapatil@gmail.com
+User Password :Priya123
